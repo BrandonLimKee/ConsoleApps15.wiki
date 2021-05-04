@@ -29,18 +29,16 @@ The Application should:
 ### Stage 3
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
-*The student should add a Class diagram of the completed App01 here*
-![App01 Class Diagram](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01ClassDiagram.PNG)
-This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
 
+![App01 Class Diagram](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01ClassDiagram.PNG)
+This diagram was created in Visual Studio.
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01ConsoleTest.PNG)
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01UnitTest.PNG)
 
-*This screen shot needs replacing by the students own unit testing*
 ## Web App Screen Shots (16 Marks)
-*A screen shot of the Web App version of the distance converter should be placed here*
+
 ## Testing: Black Box (30 Marks)
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
