@@ -61,14 +61,14 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | Error Message | ok |
+| 02 | Invalid unit | choice = 55 | Error Message | Error Message | ok |
+| 03 | Invalid number | choice = "miles" | Error Message | Error Message | ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
+1. Add a way for the user to use the same units from a previous conversion without having to select them again from the start of the app
+2. Make the app into a website to make it look better than the Console
+3. Let the user exit back to the app selection menu when they are finished with the app
+4. Ask the user how many decimal places they want their answer to have
 5. Improvement, Extension or limitation
 
