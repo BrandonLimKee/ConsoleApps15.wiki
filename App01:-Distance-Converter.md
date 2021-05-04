@@ -36,7 +36,7 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Unit Testing](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01UnitTest.PNG)
 
 *This screen shot needs replacing by the students own unit testing*
 ## Web App Screen Shots (16 Marks)
