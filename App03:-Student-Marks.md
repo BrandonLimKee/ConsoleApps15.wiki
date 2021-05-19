@@ -23,9 +23,9 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram (12 Marks)
-*to be inserted by the student*
+![Use Case Diagram](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03UseCaseDiagram.PNG)
 ### UML: Class Diagram (16 Marks)
-*to be inserted by the student*
+![Class Diagram](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03ClassDiagram.PNG)
 ## Testing
 ### Example Screen Shots (36 Marks)
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
