@@ -28,15 +28,40 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screenshots as possible*
-### Black Box Testing
-*NONE*
+Post Message and Photo Test
+
+![Test](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04ConsoleTest1.PNG)
+
+Display all post Test
+
+![Test](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04ConsoleTest2.PNG)
+
+Display all the posts of a particular author Test
+
+![Test](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04ConsoleTest3.PNG)
+
+Remove post Test
+
+![Test](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04ConsoleTest4.PNG)
+
+Comment Test
+
+![Test](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04ConsoleTest5.PNG)
+
+Like Test
+
+![Test](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04ConsoleTest6.PNG)
+
+Unlike Test
+
+![Test](https://github.com/BrandonLimKee/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04ConsoleTest7.PNG)
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Create a desktop version of the app
+2. Give the user the choice to like a post while post after post are displayed
+3. Let users search for a particular post using ID
+4. Allow comments to have authors
+5. Add a dislike counter
 
 
